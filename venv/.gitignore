@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Configuración de herramientas
+.streamlit/
+.vscode/
+
+# Otros archivos innecesarios
+.DS_Store
